@@ -72,6 +72,16 @@
         "postalCode": "560102",
         "addressCountry": "IN"
       },
+      "areaServed": [
+        {
+          "@type": "Place",
+          "name": "HSR Layout, Bengaluru"
+        },
+        {
+          "@type": "City",
+          "name": "Bengaluru"
+        }
+      ],
       "openingHoursSpecification": [
         {
           "@type": "OpeningHoursSpecification",
@@ -100,6 +110,64 @@
           "closes": "20:00"
         }
       ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://thegynaegeek.com/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://thegynaegeek.com/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://thegynaegeek.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "When should I consult a gynaecologist?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You should consult a gynaecologist for routine preventive check-ups and cervical cancer screening, or promptly if you experience irregular or heavy periods, pelvic pain, PCOS symptoms, unusual discharge, menopausal changes, or pregnancy-related concerns."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens during a gynaecology or fertility consultation with Dr. Geetha R?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Consultations begin with an unhurried review of your medical history, symptoms, and prior reports. Based on your needs, Dr. Geetha R recommends targeted clinical evaluation, ultrasound, or laboratory tests and explains transparent, evidence-based options."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When should I seek medical advice for PCOS or irregular periods?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Seek medical evaluation if your menstrual cycles are consistently shorter than 21 days or longer than 35 days, if periods are unusually heavy or painful, or if irregular cycles occur alongside persistent acne, unwanted hair growth, or difficulty conceiving."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is laparoscopic gynaecological surgery and when is it recommended?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Laparoscopic (keyhole) surgery uses 3–5mm incisions and a high-definition camera to treat uterine fibroids, ovarian cysts, endometriosis, or perform Total Laparoscopic Hysterectomy (TLH) with minimal scarring and typically shorter hospital stays."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can patients in HSR Layout and across Bengaluru book an appointment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Patients from HSR Layout (Sectors 1–6), Agara, Koramangala, BTM Layout, Bellandur, Sarjapur Road, and across Bengaluru can call +91 8075631422 or submit an appointment enquiry via the consultation form on this page."
+          }
+        }
+      ]
     }
   ]
 }
@@ -124,8 +192,9 @@
       border: 1px solid rgba(40, 91, 88, 0.12);
     }
   </style>
+<!-- GA4_MEASUREMENT_ID_PENDING: Add Google Analytics 4 gtag.js snippet here once Measurement ID is confirmed -->
 </head>
-<body class="bg-background text-on-surface font-body-md antialiased min-h-screen flex flex-col selection:bg-secondary-container selection:text-primary">
+<body class="bg-background text-on-surface font-body-md antialiased min-h-screen flex flex-col selection:bg-secondary-container selection:text-primary pb-16 md:pb-0">
 <!-- 1. FULL DESKTOP & RESPONSIVE HEADER -->
 <header class="sticky top-0 z-50 w-full bg-surface/95 backdrop-blur-md border-b border-outline-variant/30 shadow-sm">
 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 sm:py-3 flex items-center justify-between gap-2 sm:gap-3">
@@ -374,8 +443,9 @@
 <p class="font-body-sm text-sm text-on-surface-variant leading-relaxed">Routine check-ups, Pap smears, cervical cancer screenings, and holistic pelvic wellness examinations.</p>
 </div>
 </div>
-<div class="px-5 pb-5 pt-3 border-t border-outline-variant/30 flex items-center text-xs font-semibold text-secondary mt-auto">
+<div class="px-5 pb-5 pt-3 border-t border-outline-variant/30 flex items-center justify-between text-xs font-semibold text-secondary mt-auto">
 <span class="">Preventive Screening &amp; Wellness</span>
+<a class="text-primary hover:text-secondary inline-flex items-center gap-0.5 shrink-0" href="services/gynaecology-consultations.html">Details <span class="material-symbols-outlined text-[15px]">arrow_forward</span></a>
 </div>
 </div>
 <!-- 2. Fertility Consultation & Evaluation -->
@@ -394,8 +464,9 @@
 <p class="font-body-sm text-sm text-on-surface-variant leading-relaxed">Laparoscopic &nbsp;myomectomy, ovarian cystectomy, and total laparoscopic hysterectomy for rapid recovery.</p>
 </div>
 </div>
-<div class="px-5 pb-5 pt-3 border-t border-outline-variant/30 flex items-center text-xs font-semibold text-secondary mt-auto">
+<div class="px-5 pb-5 pt-3 border-t border-outline-variant/30 flex items-center justify-between text-xs font-semibold text-secondary mt-auto">
 <span class="">Minimal Scarring • Rapid Recovery</span>
+<a class="text-primary hover:text-secondary inline-flex items-center gap-0.5 shrink-0" href="services/laparoscopic-gynaecological-surgery.html">Details <span class="material-symbols-outlined text-[15px]">arrow_forward</span></a>
 </div>
 </div>
 <!-- 4. Hysteroscopic Surgery -->
@@ -417,8 +488,9 @@
 <p class="font-body-sm text-sm text-on-surface-variant leading-relaxed">Diagnostic and operative hysteroscopy, polyp removal, intrauterine septum resection, and Asherman's lysis.</p>
 </div>
 </div>
-<div class="px-5 pb-5 pt-3 border-t border-outline-variant/30 flex items-center text-xs font-semibold text-secondary mt-auto">
+<div class="px-5 pb-5 pt-3 border-t border-outline-variant/30 flex items-center justify-between text-xs font-semibold text-secondary mt-auto">
 <span class="">No external cuts • Fast discharge</span>
+<a class="text-primary hover:text-secondary inline-flex items-center gap-0.5 shrink-0" href="services/hysteroscopic-surgery.html">Details <span class="material-symbols-outlined text-[15px]">arrow_forward</span></a>
 </div>
 </div>
 <!-- 5. Pregnancy & High-Risk Care -->
@@ -440,16 +512,17 @@
 <p class="font-body-sm text-sm text-on-surface-variant leading-relaxed">Comprehensive antenatal pathways, maternal-foetal monitoring, gestational hypertension, and diabetes management.</p>
 </div>
 </div>
-<div class="px-5 pb-5 pt-3 border-t border-outline-variant/30 flex items-center text-xs font-semibold text-secondary mt-auto">
+<div class="px-5 pb-5 pt-3 border-t border-outline-variant/30 flex items-center justify-between text-xs font-semibold text-secondary mt-auto">
 <span class="">Antenatal &amp; High-Risk Monitoring</span>
+<a class="text-primary hover:text-secondary inline-flex items-center gap-0.5 shrink-0" href="services/pregnancy-high-risk-care.html">Details <span class="material-symbols-outlined text-[15px]">arrow_forward</span></a>
 </div>
 </div>
 <!-- 6. PCOS & Hormonal Health -->
-<div class="bg-surface-container-lowest rounded-2xl clinical-border shadow-sm hover:shadow-md hover:border-secondary transition-all overflow-hidden flex flex-col group justify-between"><div><div class="w-full h-48 overflow-hidden relative"><img alt="PCOS and hormonal health consultation with Dr. Geetha R" class="w-full h-full object-cover rounded-t-xl group-hover:scale-105 transition-transform duration-300" decoding="async" height="512" loading="lazy" src="assets/images/pcos-hormonal-health.png" style="object-position: 50% 20%;" width="341"><div class="absolute top-3 right-3"><span class="text-label-sm text-xs px-2.5 py-0.5 rounded-full bg-surface-container-lowest/90 backdrop-blur-md text-primary shadow-sm font-semibold">Endocrine</span></div></div><div class="p-5 flex-1 flex flex-col"><div class="flex items-center gap-2 mb-2"><div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary shrink-0"><span class="material-symbols-outlined text-[18px]">water_drop</span></div><h3 class="font-title-md text-base font-bold text-primary">5. PCOS &amp; Hormonal Health</h3></div><p class="font-body-sm text-sm text-on-surface-variant leading-relaxed">Evidence-based holistic strategies for menstrual irregularity, metabolic resilience, and androgen excess.</p></div></div><div class="px-5 pb-5 pt-3 border-t border-outline-variant/30 flex items-center text-xs font-semibold text-secondary mt-auto"><span class="">Metabolic &amp; Lifestyle Guidance</span></div></div>
+<div class="bg-surface-container-lowest rounded-2xl clinical-border shadow-sm hover:shadow-md hover:border-secondary transition-all overflow-hidden flex flex-col group justify-between"><div><div class="w-full h-48 overflow-hidden relative"><img alt="PCOS and hormonal health consultation with Dr. Geetha R" class="w-full h-full object-cover rounded-t-xl group-hover:scale-105 transition-transform duration-300" decoding="async" height="512" loading="lazy" src="assets/images/pcos-hormonal-health.png" style="object-position: 50% 20%;" width="341"><div class="absolute top-3 right-3"><span class="text-label-sm text-xs px-2.5 py-0.5 rounded-full bg-surface-container-lowest/90 backdrop-blur-md text-primary shadow-sm font-semibold">Endocrine</span></div></div><div class="p-5 flex-1 flex flex-col"><div class="flex items-center gap-2 mb-2"><div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary shrink-0"><span class="material-symbols-outlined text-[18px]">water_drop</span></div><h3 class="font-title-md text-base font-bold text-primary">5. PCOS &amp; Hormonal Health</h3></div><p class="font-body-sm text-sm text-on-surface-variant leading-relaxed">Evidence-based holistic strategies for menstrual irregularity, metabolic resilience, and androgen excess.</p></div></div><div class="px-5 pb-5 pt-3 border-t border-outline-variant/30 flex items-center justify-between text-xs font-semibold text-secondary mt-auto"><span class="">Metabolic &amp; Lifestyle Guidance</span><a class="text-primary hover:text-secondary inline-flex items-center gap-0.5 shrink-0" href="services/pcos-hormonal-health.html">Details <span class="material-symbols-outlined text-[15px]">arrow_forward</span></a></div></div>
 <!-- 7. Menstrual & Menopause Concerns -->
-<div class="bg-surface-container-lowest rounded-2xl clinical-border shadow-sm hover:shadow-md hover:border-secondary transition-all overflow-hidden flex flex-col group justify-between"><div><div class="w-full h-48 overflow-hidden relative"><img alt="Menstrual and menopause care consultation with Dr. Geetha R" class="w-full h-full object-cover rounded-t-xl group-hover:scale-105 transition-transform duration-300" decoding="async" height="341" loading="lazy" src="assets/images/menstrual-menopause-care.png" style="object-position: 50% 20%;" width="512"><div class="absolute top-3 right-3"><span class="text-label-sm text-xs px-2.5 py-0.5 rounded-full bg-surface-container-lowest/90 backdrop-blur-md text-on-surface-variant shadow-sm font-semibold">Menopause</span></div></div><div class="p-5 flex-1 flex flex-col"><div class="flex items-center gap-2 mb-2"><div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary shrink-0"><span class="material-symbols-outlined text-[18px]">calendar_month</span></div><h3 class="font-title-md text-base font-bold text-primary">6. Menstrual &amp; Menopause Concerns</h3></div><p class="font-body-sm text-sm text-on-surface-variant leading-relaxed">Perimenopause transition, severe dysmenorrhea, abnormal uterine bleeding, and tailored hormone support.</p></div></div><div class="px-5 pb-5 pt-3 border-t border-outline-variant/30 flex items-center text-xs font-semibold text-secondary mt-auto"><span class="">Comfort &amp; Long-Term Balance</span></div></div>
+<div class="bg-surface-container-lowest rounded-2xl clinical-border shadow-sm hover:shadow-md hover:border-secondary transition-all overflow-hidden flex flex-col group justify-between"><div><div class="w-full h-48 overflow-hidden relative"><img alt="Menstrual and menopause care consultation with Dr. Geetha R" class="w-full h-full object-cover rounded-t-xl group-hover:scale-105 transition-transform duration-300" decoding="async" height="341" loading="lazy" src="assets/images/menstrual-menopause-care.png" style="object-position: 50% 20%;" width="512"><div class="absolute top-3 right-3"><span class="text-label-sm text-xs px-2.5 py-0.5 rounded-full bg-surface-container-lowest/90 backdrop-blur-md text-on-surface-variant shadow-sm font-semibold">Menopause</span></div></div><div class="p-5 flex-1 flex flex-col"><div class="flex items-center gap-2 mb-2"><div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary shrink-0"><span class="material-symbols-outlined text-[18px]">calendar_month</span></div><h3 class="font-title-md text-base font-bold text-primary">6. Menstrual &amp; Menopause Concerns</h3></div><p class="font-body-sm text-sm text-on-surface-variant leading-relaxed">Perimenopause transition, severe dysmenorrhea, abnormal uterine bleeding, and tailored hormone support.</p></div></div><div class="px-5 pb-5 pt-3 border-t border-outline-variant/30 flex items-center justify-between text-xs font-semibold text-secondary mt-auto"><span class="">Comfort &amp; Long-Term Balance</span><a class="text-primary hover:text-secondary inline-flex items-center gap-0.5 shrink-0" href="services/menstrual-menopause-care.html">Details <span class="material-symbols-outlined text-[15px]">arrow_forward</span></a></div></div>
 <!-- 8. Cosmetic & Functional Gynaecology -->
-<div class="bg-surface-container-lowest rounded-2xl clinical-border shadow-sm hover:shadow-md hover:border-secondary transition-all overflow-hidden flex flex-col group justify-between"><div><div class="w-full h-48 overflow-hidden relative"><img alt="Dr. Geetha R performing a cosmetic and functional gynaecology procedure" class="w-full h-full object-cover rounded-t-xl group-hover:scale-105 transition-transform duration-300" decoding="async" height="512" loading="lazy" src="assets/images/cosmetic-functional-gynaecology.jpg" style="object-position: 50% 25%;" width="384"><div class="absolute top-3 right-3 z-10"><span class="text-label-sm text-xs px-2.5 py-0.5 rounded-full bg-tertiary-fixed text-tertiary shadow-sm font-semibold">Regenerative</span></div></div><div class="p-5 flex-1 flex flex-col"><div class="flex items-center gap-2 mb-2"><div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary shrink-0"><span class="material-symbols-outlined text-[18px]">spa</span></div><h3 class="font-title-md text-base font-bold text-primary">7. Cosmetic &amp; Functional Gynaecology</h3></div><p class="font-body-sm text-sm text-on-surface-variant leading-relaxed">Aesthetic restoration, regenerative intimate wellness, and functional pelvic floor rehabilitation.</p></div></div><div class="px-5 pb-5 pt-3 border-t border-outline-variant/30 flex items-center text-xs font-semibold text-tertiary mt-auto"><span class="">Goa Fellowship Trained</span></div></div>
+<div class="bg-surface-container-lowest rounded-2xl clinical-border shadow-sm hover:shadow-md hover:border-secondary transition-all overflow-hidden flex flex-col group justify-between"><div><div class="w-full h-48 overflow-hidden relative"><img alt="Dr. Geetha R performing a cosmetic and functional gynaecology procedure" class="w-full h-full object-cover rounded-t-xl group-hover:scale-105 transition-transform duration-300" decoding="async" height="512" loading="lazy" src="assets/images/cosmetic-functional-gynaecology.jpg" style="object-position: 50% 25%;" width="384"><div class="absolute top-3 right-3 z-10"><span class="text-label-sm text-xs px-2.5 py-0.5 rounded-full bg-tertiary-fixed text-tertiary shadow-sm font-semibold">Regenerative</span></div></div><div class="p-5 flex-1 flex flex-col"><div class="flex items-center gap-2 mb-2"><div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary shrink-0"><span class="material-symbols-outlined text-[18px]">spa</span></div><h3 class="font-title-md text-base font-bold text-primary">7. Cosmetic &amp; Functional Gynaecology</h3></div><p class="font-body-sm text-sm text-on-surface-variant leading-relaxed">Aesthetic restoration, regenerative intimate wellness, and functional pelvic floor rehabilitation.</p></div></div><div class="px-5 pb-5 pt-3 border-t border-outline-variant/30 flex items-center justify-between text-xs font-semibold text-tertiary mt-auto"><span class="">Goa Fellowship Trained</span><a class="text-primary hover:text-secondary inline-flex items-center gap-0.5 shrink-0" href="services/cosmetic-functional-gynaecology.html">Details <span class="material-symbols-outlined text-[15px]">arrow_forward</span></a></div></div>
 </div>
 </div>
 </section>
@@ -614,6 +687,38 @@
 </div>
 </div>
 </section>
+<!-- 6B. FREQUENTLY ASKED QUESTIONS (AEO & GEO) -->
+<section class="py-16 lg:py-20 bg-surface-container-low/40 border-b border-outline-variant/30" id="faq-section">
+<div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center max-w-2xl mx-auto mb-10">
+<span class="font-label-sm text-xs font-semibold text-secondary uppercase tracking-widest block mb-2">Patient Guidance</span>
+<h2 class="font-headline-lg text-3xl sm:text-4xl text-primary font-bold">Frequently Asked Questions</h2>
+<p class="font-body-md text-base text-on-surface-variant mt-2">Clear answers to common gynaecology, obstetrics, fertility, and keyhole surgery questions.</p>
+</div>
+<div class="space-y-4">
+<div class="bg-surface-container-lowest p-5 sm:p-6 rounded-2xl clinical-border shadow-sm">
+<h3 class="font-title-md text-base sm:text-lg font-bold text-primary mb-2">When should I consult a gynaecologist?</h3>
+<p class="font-body-md text-sm sm:text-base text-on-surface-variant leading-relaxed">You should consult a gynaecologist for routine preventive check-ups and cervical cancer screening, or promptly if you experience irregular or heavy periods, pelvic pain, PCOS symptoms, unusual discharge, menopausal changes, or pregnancy-related concerns. <a class="text-secondary font-semibold hover:underline" href="services/gynaecology-consultations.html">Explore Gynaecology Consultations →</a></p>
+</div>
+<div class="bg-surface-container-lowest p-5 sm:p-6 rounded-2xl clinical-border shadow-sm">
+<h3 class="font-title-md text-base sm:text-lg font-bold text-primary mb-2">What happens during a gynaecology or fertility consultation with Dr. Geetha R?</h3>
+<p class="font-body-md text-sm sm:text-base text-on-surface-variant leading-relaxed">Consultations begin with an unhurried review of your medical history, symptoms, and prior reports. Based on your needs, Dr. Geetha R recommends targeted clinical evaluation, ultrasound, or laboratory tests and explains transparent, evidence-based options. <a class="text-secondary font-semibold hover:underline" href="services/fertility-infertility-evaluation.html">View Fertility Evaluation →</a></p>
+</div>
+<div class="bg-surface-container-lowest p-5 sm:p-6 rounded-2xl clinical-border shadow-sm">
+<h3 class="font-title-md text-base sm:text-lg font-bold text-primary mb-2">When should I seek medical advice for PCOS or irregular periods?</h3>
+<p class="font-body-md text-sm sm:text-base text-on-surface-variant leading-relaxed">Seek medical evaluation if your menstrual cycles are consistently shorter than 21 days or longer than 35 days, if periods are unusually heavy or painful, or if irregular cycles occur alongside persistent acne, unwanted hair growth, or difficulty conceiving. <a class="text-secondary font-semibold hover:underline" href="services/pcos-hormonal-health.html">Learn about PCOS &amp; Hormonal Care →</a></p>
+</div>
+<div class="bg-surface-container-lowest p-5 sm:p-6 rounded-2xl clinical-border shadow-sm">
+<h3 class="font-title-md text-base sm:text-lg font-bold text-primary mb-2">What is laparoscopic gynaecological surgery and when is it recommended?</h3>
+<p class="font-body-md text-sm sm:text-base text-on-surface-variant leading-relaxed">Laparoscopic (keyhole) surgery uses 3–5mm incisions and a high-definition camera to treat uterine fibroids, ovarian cysts, endometriosis, or perform Total Laparoscopic Hysterectomy (TLH) with minimal scarring and typically shorter hospital stays. <a class="text-secondary font-semibold hover:underline" href="services/laparoscopic-gynaecological-surgery.html">Explore Laparoscopic Surgery →</a></p>
+</div>
+<div class="bg-surface-container-lowest p-5 sm:p-6 rounded-2xl clinical-border shadow-sm">
+<h3 class="font-title-md text-base sm:text-lg font-bold text-primary mb-2">How can patients in HSR Layout and across Bengaluru book an appointment?</h3>
+<p class="font-body-md text-sm sm:text-base text-on-surface-variant leading-relaxed">Patients from HSR Layout (Sectors 1–6), Agara, Koramangala, BTM Layout, Bellandur, Sarjapur Road, and across Bengaluru can call <a class="text-primary font-semibold hover:underline" data-track-event="phone_click" href="tel:+918075631422">+91 8075631422</a> or submit an appointment enquiry via the consultation form below.</p>
+</div>
+</div>
+</div>
+</section>
 <!-- 7. APPOINTMENT ENQUIRY & CLINIC LOCATION (Desktop Side-by-Side Layout) -->
 <section class="py-16 lg:py-24" id="appointment-section">
 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -636,7 +741,7 @@
 </div>
 </div>
 <div class="pt-5 border-t border-outline-variant/30 space-y-3.5">
-<a class="flex items-center gap-3.5 text-base text-primary hover:text-secondary transition-colors" href="tel:8075631422">
+<a class="flex items-center gap-3.5 text-base text-primary hover:text-secondary transition-colors" data-track-event="phone_click" href="tel:+918075631422">
 <div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-secondary shrink-0">
 <span class="material-symbols-outlined text-[20px]">call</span>
 </div>
@@ -657,6 +762,7 @@
 </div>
 <p class="text-on-surface-variant text-xs sm:text-sm">Monday – Saturday: 10:00 AM – 1:00 PM &amp; 5:00 PM – 8:00 PM</p>
 <p class="text-xs text-on-surface-variant italic">Prior appointment recommended for reduced waiting time.</p>
+<p class="text-xs text-on-surface-variant pt-1 border-t border-outline-variant/20">Serving patients from HSR Layout (Sectors 1–6), Agara, Koramangala, BTM Layout, Bellandur, Sarjapur Road &amp; across Bengaluru.</p>
 </div>
 </div>
 </div>
@@ -787,12 +893,12 @@ document.addEventListener('DOMContentLoaded', function () {
 <div class="space-y-3">
 <h3 class="font-title-md text-sm font-bold text-primary uppercase tracking-wider">Clinical Specialities</h3>
 <ul class="space-y-2 text-sm">
-<li class=""><a class="hover:text-primary transition-colors" href="#services-section">Obstetrics &amp; High-Risk Pregnancy</a></li>
-<li class=""><a class="hover:text-primary transition-colors" href="#fertility-focus">Fertility &amp; Infertility Evaluation</a></li>
-<li class=""><a class="hover:text-primary transition-colors" href="#laparoscopy-focus">Advanced Laparoscopy (TLH, Myomectomy)</a></li>
-<li class=""><a class="hover:text-primary transition-colors" href="#services-section">Hysteroscopic Day Surgery</a></li>
-<li class=""><a class="hover:text-primary transition-colors" href="#services-section">PCOS &amp; Hormonal Balance</a></li>
-<li class=""><a class="hover:text-primary transition-colors" href="#services-section">Cosmetic &amp; Functional Gynaecology</a></li></ul>
+<li class=""><a class="hover:text-primary transition-colors" href="services/pregnancy-high-risk-care.html">Obstetrics &amp; High-Risk Pregnancy</a></li>
+<li class=""><a class="hover:text-primary transition-colors" href="services/fertility-infertility-evaluation.html">Fertility &amp; Infertility Evaluation</a></li>
+<li class=""><a class="hover:text-primary transition-colors" href="services/laparoscopic-gynaecological-surgery.html">Advanced Laparoscopy (TLH, Myomectomy)</a></li>
+<li class=""><a class="hover:text-primary transition-colors" href="services/hysteroscopic-surgery.html">Hysteroscopic Day Surgery</a></li>
+<li class=""><a class="hover:text-primary transition-colors" href="services/pcos-hormonal-health.html">PCOS &amp; Hormonal Balance</a></li>
+<li class=""><a class="hover:text-primary transition-colors" href="services/cosmetic-functional-gynaecology.html">Cosmetic &amp; Functional Gynaecology</a></li></ul>
 </div>
 <!-- Col 3: Quick Navigation -->
 <div class="space-y-3">
@@ -800,16 +906,16 @@ document.addEventListener('DOMContentLoaded', function () {
 <ul class="space-y-2 text-sm">
 <li class=""><a class="hover:text-primary transition-colors" href="#about-dr-geetha">About Dr. Geetha</a></li>
 <li class=""><a class="hover:text-primary transition-colors" href="#academic-honours">Academic Honours &amp; Awards</a></li>
-<li class=""><a class="hover:text-primary transition-colors" href="#clinic-location">Clinic Location &amp; Map</a></li>
+<li class=""><a class="hover:text-primary transition-colors" href="#faq-section">Patient FAQs</a></li>
+<li class=""><a class="hover:text-primary transition-colors" href="#clinic-location">Clinic Location &amp; Timings</a></li>
 <li class=""><a class="hover:text-primary transition-colors" href="#appointment-section">Book an Appointment</a></li>
-<li class=""><a class="hover:text-primary transition-colors" href="#appointment-section">Privacy Policy</a></li>
 </ul>
 </div>
 <!-- Col 4: Contact & Appointments -->
 <div class="space-y-3">
 <h3 class="font-title-md text-sm font-bold text-primary uppercase tracking-wider">Appointments</h3>
 <p class="text-sm">HSR Layout, Bengaluru, Karnataka 560102</p>
-<p class="text-sm font-semibold text-primary">Tel: <a class="hover:underline" href="tel:8075631422">+91 8075631422</a></p>
+<p class="text-sm font-semibold text-primary">Tel: <a class="hover:underline" data-track-event="phone_click" href="tel:+918075631422">+91 8075631422</a></p>
 <p class="text-sm text-secondary">Email: <a class="hover:underline" href="mailto:drgeethagynaec@gmail.com">drgeethagynaec@gmail.com</a></p>
 </div>
 </div>
@@ -824,7 +930,18 @@ document.addEventListener('DOMContentLoaded', function () {
 </div>
 </div>
 </footer>
-<!-- Interactive script for Navigation Drawer toggle -->
+<!-- Mobile Sticky Call & Book Bar -->
+<div class="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-surface/95 backdrop-blur-md border-t border-outline-variant/40 px-3 py-2.5 flex items-center gap-2.5 shadow-lg">
+<a class="flex-1 h-11 bg-primary text-on-primary font-label-lg text-sm rounded-xl inline-flex items-center justify-center gap-1.5" data-track-event="phone_click" href="tel:+918075631422">
+<span class="material-symbols-outlined text-[18px]">call</span>
+<span>Call Now</span>
+</a>
+<a class="flex-1 h-11 bg-secondary text-on-secondary font-label-lg text-sm rounded-xl inline-flex items-center justify-center gap-1.5" href="#appointment-section">
+<span class="material-symbols-outlined text-[18px]">calendar_today</span>
+<span>Book Visit</span>
+</a>
+</div>
+<!-- Interactive script for Navigation Drawer toggle & Conversion Tracking -->
 <script>
   const menuBtn = document.getElementById('menu-btn');
   const closeDrawerBtn = document.getElementById('close-drawer');
@@ -848,6 +965,23 @@ document.addEventListener('DOMContentLoaded', function () {
   document.querySelectorAll('#nav-drawer a').forEach(link => {
     link.addEventListener('click', closeDrawer);
   });
+
+  document.querySelectorAll('[data-track-event]').forEach(el => {
+    el.addEventListener('click', function () {
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', el.getAttribute('data-track-event'), { page_path: window.location.pathname });
+      }
+    });
+  });
+
+  const apptForm = document.querySelector('#appointment-section form');
+  if (apptForm) {
+    apptForm.addEventListener('submit', function () {
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', 'appointment_form_submit', { page_path: window.location.pathname });
+      }
+    });
+  }
 </script>
 
 
